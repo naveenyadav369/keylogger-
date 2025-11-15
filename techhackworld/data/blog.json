@@ -1,0 +1,56 @@
+[
+  {
+    "id": "top-10-soc-tools-2025",
+    "title": "Top 10 SOC Tools Every Security Analyst Should Master in 2025",
+    "slug": "top-10-soc-tools-2025",
+    "excerpt": "Discover the essential security operations center tools that are shaping the future of threat detection and incident response.",
+    "content": "Security Operations Centers (SOCs) are the frontline defense against cyber threats. In 2025, the landscape of SOC tools has evolved significantly...",
+    "author": {
+      "name": "Sarah Chen",
+      "avatar": "/images/instructors/sarah-chen.jpg",
+      "title": "Senior SOC Manager"
+    },
+    "category": "SOC Operations",
+    "tags": ["SOC", "SIEM", "Tools", "Threat Detection"],
+    "thumbnail": "/images/blog/soc-tools.jpg",
+    "publishedAt": "2025-01-15",
+    "readTime": "8 min read",
+    "views": 12400
+  },
+  {
+    "id": "mitre-attack-framework-guide",
+    "title": "Complete Guide to MITRE ATT&CK Framework for Threat Hunters",
+    "slug": "mitre-attack-framework-guide",
+    "excerpt": "Learn how to leverage the MITRE ATT&CK framework to enhance your threat hunting capabilities and improve detection strategies.",
+    "content": "The MITRE ATT&CK framework has become the industry standard for understanding adversary tactics and techniques...",
+    "author": {
+      "name": "Sarah Chen",
+      "avatar": "/images/instructors/sarah-chen.jpg",
+      "title": "Senior SOC Manager"
+    },
+    "category": "Threat Hunting",
+    "tags": ["MITRE ATT&CK", "Threat Hunting", "Detection", "TTPs"],
+    "thumbnail": "/images/blog/mitre-attack.jpg",
+    "publishedAt": "2025-01-10",
+    "readTime": "12 min read",
+    "views": 8900
+  },
+  {
+    "id": "cloud-security-best-practices",
+    "title": "Cloud Security Best Practices: Securing Your AWS Infrastructure",
+    "slug": "cloud-security-best-practices",
+    "excerpt": "Essential security practices for protecting your AWS cloud environment, from IAM policies to network segmentation.",
+    "content": "As organizations continue to migrate to the cloud, security remains a top concern. This comprehensive guide covers...",
+    "author": {
+      "name": "Dr. Aisha Patel",
+      "avatar": "/images/instructors/aisha-patel.jpg",
+      "title": "Cloud Security Architect"
+    },
+    "category": "Cloud Security",
+    "tags": ["AWS", "Cloud Security", "IAM", "Best Practices"],
+    "thumbnail": "/images/blog/cloud-security.jpg",
+    "publishedAt": "2025-01-05",
+    "readTime": "10 min read",
+    "views": 15600
+  }
+]

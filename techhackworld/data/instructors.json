@@ -1,0 +1,53 @@
+[
+  {
+    "id": "sarah-chen",
+    "name": "Sarah Chen",
+    "title": "Senior SOC Manager",
+    "slug": "sarah-chen",
+    "avatar": "/images/instructors/sarah-chen.jpg",
+    "bio": "Sarah has over 12 years of experience in cybersecurity operations, leading SOC teams at Fortune 500 companies. She specializes in threat hunting, incident response, and SIEM architecture. Sarah holds CISSP, GCIH, and GCIA certifications.",
+    "expertise": ["SOC Operations", "Threat Hunting", "SIEM", "Incident Response", "Security Analytics"],
+    "certifications": ["CISSP", "GCIH", "GCIA", "CEH"],
+    "courses": ["SOC Analyst Bootcamp", "Advanced Threat Hunting"],
+    "students": 4200,
+    "rating": 4.9,
+    "social": {
+      "linkedin": "https://linkedin.com/in/sarahchen",
+      "twitter": "https://twitter.com/sarahchen_sec"
+    }
+  },
+  {
+    "id": "marcus-rodriguez",
+    "name": "Marcus Rodriguez",
+    "title": "Lead Penetration Tester",
+    "slug": "marcus-rodriguez",
+    "avatar": "/images/instructors/marcus-rodriguez.jpg",
+    "bio": "Marcus is an OSCP-certified penetration tester with 10+ years of experience conducting security assessments for government and private sector clients. He has discovered critical vulnerabilities in major platforms and regularly speaks at security conferences.",
+    "expertise": ["Penetration Testing", "Web Application Security", "Network Security", "Exploit Development", "Red Teaming"],
+    "certifications": ["OSCP", "OSCE", "GPEN", "GWAPT"],
+    "courses": ["Penetration Testing Professional", "Advanced Web Exploitation"],
+    "students": 3100,
+    "rating": 4.9,
+    "social": {
+      "linkedin": "https://linkedin.com/in/marcusrodriguez",
+      "twitter": "https://twitter.com/marcus_pentest"
+    }
+  },
+  {
+    "id": "aisha-patel",
+    "name": "Dr. Aisha Patel",
+    "title": "Cloud Security Architect",
+    "slug": "aisha-patel",
+    "avatar": "/images/instructors/aisha-patel.jpg",
+    "bio": "Dr. Patel holds a Ph.D. in Computer Science and has architected secure cloud solutions for enterprises migrating to AWS, Azure, and GCP. She is a certified cloud security professional with expertise in compliance, DevSecOps, and zero-trust architecture.",
+    "expertise": ["Cloud Security", "AWS", "Azure", "GCP", "DevSecOps", "Compliance"],
+    "certifications": ["CCSP", "AWS Security Specialty", "Azure Security Engineer", "CISSP"],
+    "courses": ["Cloud Security Fundamentals", "DevSecOps Mastery"],
+    "students": 5600,
+    "rating": 4.8,
+    "social": {
+      "linkedin": "https://linkedin.com/in/aishapatel",
+      "twitter": "https://twitter.com/dr_aisha_cloud"
+    }
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "soc-analyst-bootcamp",
+    "title": "SOC Analyst Bootcamp",
+    "slug": "soc-analyst-bootcamp",
+    "description": "12-week intensive program covering SIEM, threat hunting, incident response, and real-world SOC operations. Hands-on labs with Splunk, ELK Stack, and enterprise security tools.",
+    "shortDescription": "SOC Analyst Bootcamp — 12 weeks, live labs, SIEM, threat hunting.",
+    "difficulty": "Intermediate",
+    "duration": "12 weeks",
+    "price": 1299,
+    "rating": 4.8,
+    "students": 2847,
+    "instructor": {
+      "name": "Sarah Chen",
+      "title": "Senior SOC Manager",
+      "avatar": "/images/instructors/sarah-chen.jpg"
+    },
+    "thumbnail": "/images/courses/soc-analyst.jpg",
+    "tags": ["SOC", "SIEM", "Threat Hunting", "Incident Response"],
+    "skills": ["Splunk", "ELK Stack", "Log Analysis", "Threat Detection", "MITRE ATT&CK"],
+    "curriculum": [
+      {
+        "module": "Introduction to SOC Operations",
+        "lessons": ["SOC Fundamentals", "Security Operations Center Architecture", "Analyst Roles and Responsibilities", "Security Monitoring Basics"]
+      },
+      {
+        "module": "SIEM Fundamentals",
+        "lessons": ["Introduction to SIEM", "Splunk Basics", "ELK Stack Overview", "Log Collection and Parsing", "Creating Dashboards"]
+      },
+      {
+        "module": "Threat Detection",
+        "lessons": ["Threat Intelligence", "IOC Analysis", "Behavioral Analytics", "Anomaly Detection", "Alert Triage"]
+      },
+      {
+        "module": "Incident Response",
+        "lessons": ["IR Framework", "Containment Strategies", "Evidence Collection", "Root Cause Analysis", "Post-Incident Review"]
+      },
+      {
+        "module": "Advanced Threat Hunting",
+        "lessons": ["Hypothesis-Driven Hunting", "MITRE ATT&CK Framework", "Advanced Persistent Threats", "Hunting with SIEM", "Threat Hunt Reports"]
+      },
+      {
+        "module": "Capstone Project",
+        "lessons": ["Real-World SOC Simulation", "Team-Based Incident Response", "Final Assessment"]
+      }
+    ],
+    "prerequisites": ["Basic networking knowledge", "Understanding of operating systems", "Familiarity with command line"],
+    "outcomes": ["Monitor and analyze security events", "Detect and respond to threats", "Use SIEM tools effectively", "Conduct threat hunting operations", "Document incidents professionally"]
+  },
+  {
+    "id": "penetration-testing-pro",
+    "title": "Penetration Testing Professional",
+    "slug": "penetration-testing-pro",
+    "description": "Comprehensive penetration testing course covering reconnaissance, exploitation, post-exploitation, and reporting. Master tools like Metasploit, Burp Suite, and Nmap.",
+    "shortDescription": "Master penetration testing with hands-on labs and real-world scenarios.",
+    "difficulty": "Advanced",
+    "duration": "16 weeks",
+    "price": 1599,
+    "rating": 4.9,
+    "students": 1923,
+    "instructor": {
+      "name": "Marcus Rodriguez",
+      "title": "Lead Penetration Tester",
+      "avatar": "/images/instructors/marcus-rodriguez.jpg"
+    },
+    "thumbnail": "/images/courses/pentest-pro.jpg",
+    "tags": ["Penetration Testing", "Ethical Hacking", "Web Security", "Network Security"],
+    "skills": ["Metasploit", "Burp Suite", "Nmap", "Exploitation", "Report Writing"],
+    "curriculum": [
+      {
+        "module": "Reconnaissance & Information Gathering",
+        "lessons": ["OSINT Techniques", "Network Scanning", "Service Enumeration", "Vulnerability Scanning"]
+      },
+      {
+        "module": "Web Application Testing",
+        "lessons": ["OWASP Top 10", "SQL Injection", "XSS Attacks", "CSRF", "Authentication Bypass", "Burp Suite Mastery"]
+      },
+      {
+        "module": "Network Penetration Testing",
+        "lessons": ["Network Architecture", "Exploitation Techniques", "Privilege Escalation", "Lateral Movement", "Active Directory Attacks"]
+      },
+      {
+        "module": "Wireless Security",
+        "lessons": ["WiFi Protocols", "WPA/WPA2 Attacks", "Evil Twin Attacks", "Wireless Reconnaissance"]
+      },
+      {
+        "module": "Post-Exploitation",
+        "lessons": ["Maintaining Access", "Data Exfiltration", "Covering Tracks", "Pivoting Techniques"]
+      },
+      {
+        "module": "Professional Reporting",
+        "lessons": ["Executive Summaries", "Technical Findings", "Risk Assessment", "Remediation Recommendations", "Client Communication"]
+      }
+    ],
+    "prerequisites": ["Strong networking fundamentals", "Linux command line proficiency", "Basic scripting knowledge"],
+    "outcomes": ["Conduct professional penetration tests", "Identify and exploit vulnerabilities", "Write comprehensive security reports", "Understand attacker methodologies", "Prepare for OSCP certification"]
+  },
+  {
+    "id": "cloud-security-fundamentals",
+    "title": "Cloud Security Fundamentals",
+    "slug": "cloud-security-fundamentals",
+    "description": "Learn to secure cloud environments across AWS, Azure, and GCP. Cover IAM, network security, compliance, and cloud-native security tools.",
+    "shortDescription": "Secure cloud infrastructure with AWS, Azure, and GCP best practices.",
+    "difficulty": "Beginner",
+    "duration": "8 weeks",
+    "price": 899,
+    "rating": 4.7,
+    "students": 3421,
+    "instructor": {
+      "name": "Dr. Aisha Patel",
+      "title": "Cloud Security Architect",
+      "avatar": "/images/instructors/aisha-patel.jpg"
+    },
+    "thumbnail": "/images/courses/cloud-security.jpg",
+    "tags": ["Cloud Security", "AWS", "Azure", "GCP", "Compliance"],
+    "skills": ["AWS Security", "Azure Security", "IAM", "Cloud Compliance", "Security Groups"],
+    "curriculum": [
+      {
+        "module": "Cloud Security Basics",
+        "lessons": ["Cloud Computing Overview", "Shared Responsibility Model", "Cloud Security Challenges", "Compliance Frameworks"]
+      },
+      {
+        "module": "Identity and Access Management",
+        "lessons": ["IAM Principles", "AWS IAM", "Azure AD", "GCP IAM", "Multi-Factor Authentication", "Least Privilege"]
+      },
+      {
+        "module": "Network Security in the Cloud",
+        "lessons": ["VPC Configuration", "Security Groups", "Network ACLs", "VPN and Direct Connect", "DDoS Protection"]
+      },
+      {
+        "module": "Data Protection",
+        "lessons": ["Encryption at Rest", "Encryption in Transit", "Key Management", "Data Loss Prevention", "Backup Strategies"]
+      },
+      {
+        "module": "Monitoring and Logging",
+        "lessons": ["CloudTrail", "CloudWatch", "Azure Monitor", "GCP Logging", "Security Information and Event Management"]
+      },
+      {
+        "module": "Compliance and Governance",
+        "lessons": ["GDPR", "HIPAA", "PCI-DSS", "SOC 2", "Cloud Security Posture Management"]
+      }
+    ],
+    "prerequisites": ["Basic IT knowledge", "Understanding of networking concepts"],
+    "outcomes": ["Secure cloud infrastructure", "Implement IAM best practices", "Configure cloud network security", "Ensure compliance", "Monitor cloud environments"]
+  }
+]

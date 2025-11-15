@@ -1,0 +1,65 @@
+[
+  {
+    "id": "malware-analysis-lab",
+    "title": "Malware Analysis Lab",
+    "slug": "malware-analysis-lab",
+    "description": "Analyze real-world malware samples in a safe, isolated environment. Learn static and dynamic analysis techniques, reverse engineering basics, and threat intelligence gathering.",
+    "difficulty": "Advanced",
+    "duration": "4 hours",
+    "category": "Malware Analysis",
+    "thumbnail": "/images/labs/malware-analysis.jpg",
+    "tags": ["Malware", "Reverse Engineering", "Threat Intelligence"],
+    "tools": ["IDA Pro", "Ghidra", "Wireshark", "Process Monitor", "REMnux"],
+    "objectives": [
+      "Perform static malware analysis",
+      "Conduct dynamic analysis in sandbox",
+      "Extract IOCs from malware samples",
+      "Document findings professionally"
+    ],
+    "prerequisites": ["Assembly language basics", "Understanding of Windows internals"],
+    "points": 500,
+    "completions": 847
+  },
+  {
+    "id": "web-app-pentest-lab",
+    "title": "Web Application Penetration Testing",
+    "slug": "web-app-pentest-lab",
+    "description": "Practice exploiting common web vulnerabilities including SQL injection, XSS, CSRF, and authentication bypass. Use Burp Suite to identify and exploit security flaws.",
+    "difficulty": "Intermediate",
+    "duration": "3 hours",
+    "category": "Web Security",
+    "thumbnail": "/images/labs/web-pentest.jpg",
+    "tags": ["Web Security", "OWASP", "Burp Suite"],
+    "tools": ["Burp Suite", "OWASP ZAP", "SQLMap", "Nikto"],
+    "objectives": [
+      "Identify OWASP Top 10 vulnerabilities",
+      "Exploit SQL injection flaws",
+      "Perform XSS attacks",
+      "Bypass authentication mechanisms"
+    ],
+    "prerequisites": ["Basic web development knowledge", "HTTP protocol understanding"],
+    "points": 350,
+    "completions": 2134
+  },
+  {
+    "id": "network-forensics-lab",
+    "title": "Network Forensics Investigation",
+    "slug": "network-forensics-lab",
+    "description": "Investigate a simulated network breach using packet analysis, log correlation, and forensic techniques. Identify the attack vector, compromised systems, and data exfiltration.",
+    "difficulty": "Intermediate",
+    "duration": "5 hours",
+    "category": "Digital Forensics",
+    "thumbnail": "/images/labs/network-forensics.jpg",
+    "tags": ["Forensics", "Network Analysis", "Incident Response"],
+    "tools": ["Wireshark", "tcpdump", "NetworkMiner", "Zeek"],
+    "objectives": [
+      "Analyze network traffic captures",
+      "Identify malicious activity",
+      "Reconstruct attack timeline",
+      "Extract forensic artifacts"
+    ],
+    "prerequisites": ["Networking fundamentals", "TCP/IP protocol knowledge"],
+    "points": 450,
+    "completions": 1256
+  }
+]
